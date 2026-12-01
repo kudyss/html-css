@@ -1,6 +1,6 @@
 def caesarova_sifra(text: str, posun: int) -> str:
     vysledek = []
-    posun = posun % 26  
+    posun = posun % 26
 
     for znak in text:
         if "A" <= znak <= "Z":
@@ -18,9 +18,8 @@ def caesarova_sifra(text: str, posun: int) -> str:
 
 
 
-zprava = "Ahoj světe! Python 3."
-zasifrovano = caesarova_sifra(zprava, 3)
-desifrovano = caesarova_sifra(zasifrovano, -3)
+zprava = input("Zadejte text k zašifrování: ")
+posun = int(input("Zadejte posun ( 1 pro šifrování, -1 pro dešifrování): "))
 
-print("Zašifrováno:", zasifrovano)  
-print("Dešifrováno:", desifrovano)
+vysledek = caesarova_sifra(zprava, posun)
+print("Výsledek:", vysledek)
